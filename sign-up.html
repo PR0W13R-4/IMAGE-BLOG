@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up</title>
+  <style>
+    /* === Reset & Body === */
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background: linear-gradient(135deg, #000000, #1a1a2e, #16213e);
+      color: #e6e6e6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    /* === Card === */
+    .card {
+      background: rgba(25, 25, 35, 0.95);
+      padding: 30px;
+      border-radius: 15px;
+      width: 400px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.8);
+      backdrop-filter: blur(12px);
+      border: 1px solid #2a2a3a;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    h2 { 
+      color: #4a90e2; 
+      text-align: center; 
+      font-weight: 600; 
+      margin-bottom: 15px;
+      font-size: 28px;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    }
+
+    input {
+      width: 100%;
+      padding: 14px;
+      border-radius: 8px;
+      border: 1px solid #3a3a4a;
+      background: #1e1e2e;
+      color: #e6e6e6;
+      font-size: 16px;
+      transition: all 0.3s ease;
+    }
+    input:focus {
+      outline: none;
+      border: 1px solid #4a90e2;
+      box-shadow: 0 0 8px rgba(74, 144, 226, 0.4);
+      background: #2a2a3a;
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      border-radius: 8px;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      font-weight: 600;
+    }
+    .btn { 
+      background: #3a3a4a; 
+      color: #e6e6e6; 
+    }
+    .btn:hover { 
+      background: #4a4a5a; 
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+    .btn.primary {
+      background: linear-gradient(135deg, #2563eb, #1e40af);
+      color: white;
+    }
+    .btn.primary:hover {
+      background: linear-gradient(135deg, #1e40af, #2563eb);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
+    }
+
+    /* === Muted text & links === */
+    .muted {
+      font-size: 0.9rem;
+      color: #888;
+      text-align: center;
+      margin-top: 10px;
+    }
+    a { 
+      color: #4a90e2; 
+      text-decoration: none;
+      font-weight: 500;
+    }
+    a:hover { 
+      color: #6ba8e9;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <main class="auth">
+    <div class="card">
+      <h2>Sign Up</h2>
+      <input id="su-name" placeholder="Full name" />
+      <input id="su-email" placeholder="Email" type="email" />
+      <input id="su-pass" placeholder="Password" type="password" />
+      <button id="signupBtn" class="btn primary">Create Account</button>
+      <p class="muted">
+        Already have an account? <a href="sign in.html">Sign in</a>
+      </p>
+    </div>
+  </main>
+  <script src="functional.js"></script>
+</body>
+</html>
